@@ -9,7 +9,7 @@ form.addEventListener("submit", async (event) => {
 
   try {
     const formData = new FormData(form);
-    const response = await fetch("https://crisp-rosybrown-jaguar-49.hostingersite.com/api/influencers", {
+    const response = await fetch("/api/influencers", {
       method: "POST",
       body: formData
     });

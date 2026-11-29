@@ -20,7 +20,7 @@ function escapeHtml(value = "") {
 async function loadInfluencers() {
   message.textContent = "";
   try {
-    const result = await api("https://crisp-rosybrown-jaguar-49.hostingersite.com/api/influencers");
+    const result = await api("/api/influencers");
     const items = result.data || [];
     document.querySelector("#total").textContent = items.length;
     document.querySelector("#pending").textContent = items.filter(x => x.status === "pending").length;
