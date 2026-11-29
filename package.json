@@ -1,0 +1,21 @@
+{
+  "name": "influencer-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first Shopify influencer management system using JSON storage",
+  "main": "src/server.js",
+  "scripts": {
+  "dev": "cross-env APP_ENV=development node --watch src/server.js",
+  "start": "node src/server.js"
+},
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

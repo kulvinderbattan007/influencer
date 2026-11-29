@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Influencer Management</title>
+  <link rel="stylesheet" href="/admin/css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header><div><h1>Influencer Management</h1><p>Review and manage influencer applications</p></div>
+      <a class="button" href="/apply">Open application form</a>
+    </header>
+    <section class="stats">
+      <article><span>Total</span><strong id="total">0</strong></article>
+      <article><span>Pending</span><strong id="pending">0</strong></article>
+      <article><span>Approved</span><strong id="approved">0</strong></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><h2>Applications</h2><button id="refresh">Refresh</button></div>
+      <p id="message" role="status"></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Influencer</th><th>Email</th><th>Status</th><th>Storefront</th><th>Actions</th></tr></thead>
+        <tbody id="influencer-list"><tr><td colspan="5">Loading...</td></tr></tbody>
+      </table></div>
+    </section>
+    <p class="notice">Local development only. This dashboard has no merchant login yet.</p>
+  </main>
+  <script src="/admin/js/app.js" defer></script>
+</body>
+</html>

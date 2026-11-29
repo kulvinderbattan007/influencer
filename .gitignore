@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.production
+data/influencers.json
+storage/uploads/*
+!data/.gitkeep
+!storage/uploads/.gitkeep
+npm-debug.log*
