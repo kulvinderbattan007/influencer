@@ -34,7 +34,7 @@ async function loadInfluencers() {
     list.innerHTML = items.map((item) => `
       <tr>
         <td><div class="profile">
-          ${item.imageUrl ? `<img src="${escapeHtml(item.imageUrl)}" alt="">` : ""}
+          ${item.imageUrl ? `<img src="https://${escapeHtml(item.imageUrl)}" alt="">` : ""}
           <div><strong>${escapeHtml(item.name)}</strong><br><a href="${escapeHtml(item.instagramUrl)}" target="_blank" rel="noopener">Instagram</a></div>
         </div></td>
         <td>${escapeHtml(item.email)}</td>
